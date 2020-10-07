@@ -1,0 +1,4 @@
+# Privacy
+Coimbra can be used on a PC with or without network connection. When using Coimbra with network connection in your Local Area Network, the selected song, the selected instruments, the specified nicknames and system metadata are shared with all devices in that network, enabling others to participate in the music session. None of the data is being scanned, e.g. for appropriateness. Please do not share data you do not want others to see. The system metadata is about the song being played.
+
+Coimbra is not designed to send any data to or retrieve data from the internet. Your operating system may share data with developers of Coimbra, such as how often the application crashed (anonymized, aggregated), why it crashed (anonymized, not aggregated), and how often it is used (anonymized, aggregated). 
